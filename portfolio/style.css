@@ -1,0 +1,551 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.logo {
+  position: fixed;
+  top: 3%;
+  left: 20px;
+  z-index: 10;
+}
+
+.logo img {
+  width: 120px;
+  height: auto;
+  display: inline-block;
+}
+
+.nav {
+  position: fixed;
+  top: 60px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.108);
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 10;
+}
+
+.nav a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.nav a:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+.title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.title img {
+  display: block;
+  max-width: 80%;
+  height: auto;
+}
+
+section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 80px, 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  box-sizing: border-box;
+}
+
+#Home {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background-cosmic {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.background-cosmic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.background-cosmic::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+}
+
+.title {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+#Project {
+  background: 
+    linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.2) 100%
+    ),
+    #000000;
+}
+
+#About {
+  background: 
+    linear-gradient(
+      to top,
+      rgba(255, 255, 255, 0) 10%,
+      rgba(255, 255, 255, 0.2) 100%
+    ),
+    #000000;
+}
+
+#Contact {
+  background: #000;
+}
+
+#Project {
+  justify-content: flex-start;
+  padding-top: 100px;
+}
+
+.project-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.project-title h1 {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.project-description {
+  font-family: Roboto Mono;
+  text-align: center;
+  max-width: 800px;
+  margin-bottom: 60px;
+  color: #cccccc;
+  font-size: 16px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+  max-width: 1000px;
+  width: 100%;
+  padding: 0 40px;
+}
+
+.project-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.project-box:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.box-completed {
+  grid-column: 1 / 4;
+  grid-row: 1;
+}
+
+.box-3d {
+  overflow: visible;
+  padding: 0;
+  position: relative;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.box-3d spline-viewer {
+  position: absolute;
+  width: 150%;
+  height: 400px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  pointer-events: auto;
+}
+
+.box-design-exp {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.box-clients {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.project-box h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-box p {
+  font-size: 16px;
+  color: #b3b3b3;
+  margin-bottom: 20px;
+}
+
+.view-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  padding: 10px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.view-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+#About {
+  justify-content: flex-start;
+  padding-top: 100px;
+  position: relative;
+}
+
+.about-intro {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 40px;
+  margin-bottom: 80px;
+}
+
+.about-intro h3 {
+  font-size: 14px;
+  color: #999999;
+  margin-bottom: 5px;
+}
+
+.ani-box {
+  font-size: 48px;
+  font-weight: 480;
+  margin-bottom: 20px;
+}
+
+.ani::after {
+  content: "";
+  padding-left: 6px;
+  animation: ani-box 9s infinite;
+}
+
+@keyframes ani-box {
+  0%, 50% { content: "VANNADA"; }
+  51%, 100% { content: "A Software Engeneer!"; }
+}
+
+.about-intro p {
+  font-family: Roboto Mono;
+  font-size: 14px;
+  color: #b3b3b3;
+  line-height: 1.6;
+  max-width: 900px;
+}
+
+.education-container {
+  display: flex;
+  max-width: 1000px;
+  gap: 60px;
+  padding: 60px 40px;
+}
+
+.education-left {
+  flex: 1;
+  text-align: right;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  padding-right: 30px;
+}
+
+.education-right {
+  flex: 1.5;
+  padding-top: 50px;
+}
+
+.education-right h4 {
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.education-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 25px 50px;
+  text-align: center;
+}
+
+.education-box p {
+  margin-bottom: 30px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.timeline .line {
+  width: 1px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.copyright-vertical {
+  position: absolute;
+  left: 3px;
+  bottom: 20px;
+  text-align: start;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.copyright-vertical p {
+  font-size: 12px;
+  color: #808080;
+  letter-spacing: 1px;
+}
+
+#Contact spline-viewer {
+  width: 100%;
+  height: 80vh;
+}
+/* ========== TABLET (768px - 1023px) ========== */
+@media (max-width: 1023px) {
+  .logo img {
+    width: 80px;
+  }
+
+  .nav {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .project-title h1 {
+    font-size: 36px;
+  }
+
+  .project-description {
+    font-size: 14px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr 1fr;
+    max-width: 700px;
+  }
+
+  .box-completed {
+    grid-column: 1 / 3;
+  }
+
+  .box-3d {
+    display: none;
+  }
+
+
+  .box-design-exp {
+    grid-column: 1;
+  }
+
+  .box-clients {
+    grid-column: 2;
+  }
+
+  .project-box h2 {
+    font-size: 36px;
+  }
+
+  .ani-box {
+    font-size: 36px;
+  }
+
+  .education-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .education-left {
+    text-align: left;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-right: 0;
+    padding-bottom: 20px;
+  }
+
+  .education-right {
+    padding-top: 0;
+  }
+}
+
+/* ========== MOBILE (below 768px) ========== */
+@media (max-width: 767px) {
+  .logo img {
+    width: 60px;
+  }
+
+  .nav {
+    padding: 10px 15px;
+    gap: 8px;
+    top: 20px;
+    right: 10px;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  section {
+    padding: 60px 15px;
+  }
+
+  .project-title h1 {
+    font-size: 28px;
+  }
+
+  .project-description {
+    font-size: 12px;
+    padding: 0 20px;
+  }
+
+  .project-grid {
+    
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+
+  .box-completed {
+    grid-column: 1;
+  }
+
+  .box-3d {
+    display: none;
+  }
+
+  .box-design-exp {
+    grid-column: 1;
+  }
+
+  .box-clients {
+    grid-column: 1;
+  }
+
+  .project-box {
+    padding: 20px;
+  }
+
+  .project-box h2 {
+    font-size: 28px;
+  }
+
+  .about-intro {
+    padding: 0 20px;
+  }
+
+  .ani-box {
+    font-size: 28px;
+  }
+
+  .about-intro p {
+    font-size: 12px;
+  }
+
+  .education-container {
+    padding: 40px 20px;
+  }
+
+  .education-left h3 {
+    font-size: 20px;
+  }
+
+  .education-box {
+    padding: 20px 30px;
+  }
+
+  /* #Contact spline-viewer {
+    display: none;
+  } */
+
+  .copyright-vertical {
+    left: 10px;
+    bottom: 30px;
+  }
+
+  .copyright-vertical p {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BELLO</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer@1.12.28/build/spline-viewer.js"
+    ></script>
+  </head>
+  <body>
+    <div class="logo"><img src="img/logo (2).png" alt="logo" /></div>
+
+    <nav class="nav">
+      <a href="#Home">Home</a>
+      <a href="#Project">Project</a>
+      <a href="#About">About me</a>
+      <a href="#Contact">Contact</a>
+    </nav>
+
+    <section id="Home">
+      <div class="background-cosmic">
+        <img src="img/cosmic.png" alt="background" />
+      </div>
+      <div class="title">
+        <img src="img/bello (2).png" alt="hero text" />
+      </div>
+    </section>
+
+    <section id="Project">
+      <div class="project-title">
+        <h1>PROJECT</h1>
+      </div>
+
+      <div class="project-description">
+        <p>Explore my design journey and the projects.</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-box box-completed">
+          <h2>0</h2>
+          <p>Completed Projects</p>
+          <a href="#project-detail-1" class="view-btn">view</a>
+        </div>
+
+        <div class="project-box box-design-exp">
+          <h2>0</h2>
+          <p>Design Experience</p>
+          <a href="#project-detail-2" class="view-btn">view</a>
+        </div>
+
+        <div class="project-box box-3d">
+          <spline-viewer
+            url="https://prod.spline.design/8VfpZc6sKoj8kKH2/scene.splinecode"
+          ></spline-viewer>
+        </div>
+
+        <div class="project-box box-clients">
+          <h2>0</h2>
+          <p>Satisfied Clients</p>
+          <a href="#project-detail-4" class="view-btn">view</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="About">
+
+      <div class="about-intro">
+        <h3>Hi I'm</h3>
+        <div class="ani-box"><span class="ani"></span></div>
+        <p>
+          One who learns by building, breaking, and rebuilding with purpose.
+          Someone who values progress more than perfection, discipline >
+          motivation.
+        </p>
+      </div>
+
+      <div class="education-container">
+        <div class="education-left">
+          <h3>Education background</h3>
+        </div>
+
+        <div class="education-right">
+          <h4>Cambodia Academy of Digital Technology</h4>
+          <div class="education-box">
+            <p>Bachelor of computer science</p>
+            <div class="timeline">
+              <span>2024</span>
+              <div class="line"></div>
+              <span>2028</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Contact">
+      <div class="copyright-vertical">
+        <p>🕸2025 VANNADA. <br />. contact@vannada.dev</p>
+      </div>
+
+      <spline-viewer
+        url="https://prod.spline.design/BtitXiAAeEAxXHvp/scene.splinecode"
+      ></spline-viewer>
+    </section>
+  </body>
+</html>
